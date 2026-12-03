@@ -4,7 +4,7 @@ USE Ecommerce_SQL_Database;
 -- A. SELECT, WHERE, ORDER BY, GROUP BY 
 -- ==========================================
 -- Find total revenue generated per product category, ordered highest to lowest
-SELECT 
+SELECT  
     p.category,
     SUM(oi.quantity * p.price) AS total_revenue
 FROM order_items oi 
