@@ -8,7 +8,7 @@ CREATE TABLE customers (
     customer_name VARCHAR(100) NOT NULL,
     city VARCHAR(50), 
     signup_date DATE
-);
+); 
 
 -- 2. Products Table
 CREATE TABLE products (
