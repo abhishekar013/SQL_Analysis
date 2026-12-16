@@ -1,5 +1,5 @@
 USE Ecommerce_SQL_Database;
-
+  
 -- ==========================================
 -- A. SELECT, WHERE, ORDER BY, GROUP BY 
 -- ==========================================
