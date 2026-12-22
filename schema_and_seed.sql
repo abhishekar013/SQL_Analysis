@@ -1,7 +1,7 @@
 -- Create Database
 CREATE DATABASE IF NOT EXISTS Ecommerce_SQL_Database;
 USE Ecommerce_SQL_Database;
-
+ 
 -- 1. Customers Table 
 CREATE TABLE customers (   
     customer_id INT AUTO_INCREMENT PRIMARY KEY,
